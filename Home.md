@@ -1,3 +1,3 @@
 ## Welcome to the PicoBoy-Advanced wiki!
 👋The PicoBoy-Advanced is a educational RP2040 based circuit python programable game console!
-![IMG_2640](https://github.com/user-attachments/assets/277c35b7-ddfe-411d-8bd4-84bbe772d9e6)
+![2222](https://github.com/user-attachments/assets/512d72f4-9da9-44af-bb1c-ec71103d5c52)
