@@ -1,4 +1,4 @@
-[Episode 1](https://www.youtube.com/watch?v=djUxmpCNwDM&pp=ygUZUGljb0JveSBBZHZhbmNlZCB0dXRvcmlhbA%3D%3D)
+[![Episode 1](http://img.youtube.com/vi/djUxmpCNwDM&pp=ygUZUGljb0JveSBBZHZhbmNlZCB0dXRvcmlhbA%3D%3D/0.jpg)](https://www.youtube.com/watch?v=djUxmpCNwDM&pp=ygUZUGljb0JveSBBZHZhbmNlZCB0dXRvcmlhbA%3D%3D)
 
 [Episode 2](https://www.youtube.com/watch?v=GdMOKYYNErk&t=33s&pp=ygUZUGljb0JveSBBZHZhbmNlZCB0dXRvcmlhbA%3D%3D)
 
